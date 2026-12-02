@@ -13,6 +13,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v4.1.0 | [`v4.1.0`](https://github.com/chainguard-actions/clowdhaus-argo-cd-action/tree/v4.1.0) | [`1d7d335`](https://github.com/clowdhaus/argo-cd-action/commit/1d7d3355f3dbc775d7d5f0e80265af72c1067158) | [`HARDENING.md`](https://github.com/chainguard-actions/clowdhaus-argo-cd-action/blob/v4.1.0/HARDENING.md) |
 | v4.1.1 | [`v4.1.1`](https://github.com/chainguard-actions/clowdhaus-argo-cd-action/tree/v4.1.1) | [`b91f734`](https://github.com/clowdhaus/argo-cd-action/commit/b91f7344163cade7f971b2bc7b4436369846544e) | [`HARDENING.md`](https://github.com/chainguard-actions/clowdhaus-argo-cd-action/blob/v4.1.1/HARDENING.md) |
 | v4.2.0 | [`v4.2.0`](https://github.com/chainguard-actions/clowdhaus-argo-cd-action/tree/v4.2.0) | [`946f488`](https://github.com/clowdhaus/argo-cd-action/commit/946f488cf2607049c2e6ca86902ac50783927ec1) | [`HARDENING.md`](https://github.com/chainguard-actions/clowdhaus-argo-cd-action/blob/v4.2.0/HARDENING.md) |
+| v4.2.1 | [`v4.2.1`](https://github.com/chainguard-actions/clowdhaus-argo-cd-action/tree/v4.2.1) | [`f6aa6fa`](https://github.com/clowdhaus/argo-cd-action/commit/f6aa6fa5b839b45c50f26140ca844d977fb27572) | [`HARDENING.md`](https://github.com/chainguard-actions/clowdhaus-argo-cd-action/blob/v4.2.1/HARDENING.md) |
 
 ## Privacy
 
