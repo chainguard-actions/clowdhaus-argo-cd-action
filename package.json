@@ -1,0 +1,42 @@
+{
+  "name": "argo-cd-action",
+  "version": "0.0.0",
+  "private": true,
+  "description": "GitHub action for executing Argo CD",
+  "keywords": [
+    "github",
+    "actions",
+    "argo-cd",
+    "git-ops"
+  ],
+  "homepage": "https://github.com/clowdhaus/argo-cd-action#readme",
+  "bugs": {
+    "url": "https://github.com/clowdhaus/argo-cd-action/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clowdhaus/argo-cd-action.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Clowd Haus, LLC",
+  "main": "src/index.ts",
+  "scripts": {
+    "all": "npm run lint && npm run test && npm run compile",
+    "test": "vitest run",
+    "compile": "esbuild src/index.ts --bundle --platform=node --target=node24 --minify --outfile=dist/index.js",
+    "lint": "biome check --write"
+  },
+  "dependencies": {
+    "@actions/core": "^3.0.1",
+    "@actions/exec": "^3.0.0",
+    "@actions/tool-cache": "^4.0.0",
+    "string-argv": "^0.4.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
